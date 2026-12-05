@@ -10,3 +10,4 @@
 | 2026-12-05 | 做PPT的底层逻辑，让课件脱胎换骨 | 数字游牧人Samuel | AI 工具 / PPT 课件 / 豆包工作流 | 方法论拆解、案例演示、工作流、公式化表达 | [scripts/2026-12-05_ppt-underlying-logic.md](scripts/2026-12-05_ppt-underlying-logic.md) |
 | 2026-12-05 | 用AI做视频风格说不清？5个开源风格库 | AI骑士熊猫君 | AI 工具 / AI 视频 / 风格参考库 | 工具盘点、分库讲解、参考驱动、工作流建议 | [scripts/2026-12-05_ai-video-open-style-libraries.md](scripts/2026-12-05_ai-video-open-style-libraries.md) |
 | 2026-12-05 | 12月审美积累｜高级感设计 | 海明Dev | 设计审美 / 网页排版 / 字体动效 | 审美积累、案例拆解、排版组合、字体与动效清单 | [scripts/2026-12-05_december-aesthetic-design-collection.md](scripts/2026-12-05_december-aesthetic-design-collection.md) |
+| 2026-12-05 | 达芬奇色彩管线规划：两个教程叠加导致错误画面 | 拆帧（Matt） | 视频调色 / DaVinci Resolve / 色彩管理 | 教程排错、原理拆解、节点流程、案例对比 | [scripts/2026-12-05_davinci-color-pipeline-guide.md](scripts/2026-12-05_davinci-color-pipeline-guide.md) |
