@@ -24,3 +24,4 @@
 | 2026-12-05 | ［高级感］素材旋转动画（剪映剪辑教程） | GAVIN剪辑 | 剪辑教程 / 剪映 / 素材旋转动画 / 高级感运镜表现 | 屏幕演示教程、口播剪辑、旋转动效、高级感画面、剪辑灵感 | [scripts/2026-12-05_material-rotation-anim-capcut.md](scripts/2026-12-05_material-rotation-anim-capcut.md) |
 | 2026-12-05 | 扁平插画海报教程：从风格参考到动态转场 | 大白菜Cab8age | 海报设计 / 扁平插画 / 排版 / 动态海报 / 工具管线 | 粗描边扁平插画、几何造型、灯箱发光、文案排版、亚克力质感、转场动态 | [scripts/2026-12-05_flat-illustration-poster-tutorial.md](scripts/2026-12-05_flat-illustration-poster-tutorial.md) |
 | 2026-12-05 | 风过瓦檐｜像素风立体书治愈动画（原创动画作品） | 寻辰沐雨 | 原创动画 / 像素动画 / 立体书动画 / 治愈系视觉作品 | 像素风、立体书结构、瓦檐意象、治愈氛围、原创短片 | [scripts/2026-12-05_pixel-pop-up-book-animation-feng-guo-wa-yan.md](scripts/2026-12-05_pixel-pop-up-book-animation-feng-guo-wa-yan.md) |
+| 2026-12-05 | 排版增加故事感的秘籍：文字与背景 / 图像产生互动 | 无盐以兑(有课) | 平面设计 / 版式排版 / 故事感营造 / 排版教程 | 文字图像穿插、层级叠加、元素互动、对角线构图、氛围感排版、案例对照 | [scripts/2026-12-05_layout-storytelling-text-image-interaction.md](scripts/2026-12-05_layout-storytelling-text-image-interaction.md) |
