@@ -12,3 +12,4 @@
 | 2026-12-05 | 12月审美积累｜高级感设计 | 海明Dev | 设计审美 / 网页排版 / 字体动效 | 审美积累、案例拆解、排版组合、字体与动效清单 | [scripts/2026-12-05_december-aesthetic-design-collection.md](scripts/2026-12-05_december-aesthetic-design-collection.md) |
 | 2026-12-05 | 达芬奇色彩管线规划：两个教程叠加导致错误画面 | 拆帧（Matt） | 视频调色 / DaVinci Resolve / 色彩管理 | 教程排错、原理拆解、节点流程、案例对比 | [scripts/2026-12-05_davinci-color-pipeline-guide.md](scripts/2026-12-05_davinci-color-pipeline-guide.md) |
 | 2026-12-05 | 别再用 Codex 做个人作品集网站：AI 设计师作品集三维度自检 | 酒仙桥的设计师 | 求职作品集 / UI 设计 / AI 设计能力 / Vibe Coding | 方法论拆解、招聘趋势、项目选型、案例对比、求职建议 | [scripts/2026-12-05_portfolio-not-codex-site.md](scripts/2026-12-05_portfolio-not-codex-site.md) |
+| 2026-12-05 | NEON + Blender + GPT image 2.6 + AE：全 AI 三维概念车工作流 | 爱你美神 | AI 设计工作流 / 3D 建模 / Blender / AIGC 管线 | 全 AI 链路、工具串联、概念设定、建模材质动画渲染、后期包装、可复用流程 | [scripts/2026-12-05_neon-blender-gpt-image-aefx-pipeline.md](scripts/2026-12-05_neon-blender-gpt-image-aefx-pipeline.md) |
