@@ -21,3 +21,4 @@
 | 2026-12-05 | 制片工具清单 15 秒动态图鉴：16 个项目四组索引 | P.p | 工具索引 / 动态图鉴 / Three.js 场景 / 设计工具整理 | 清单可视化、分组归类、贴纸动画、镜头移动、工具栈管线、案例展示 | [scripts/2026-12-05_production-tool-index-animated-gallery.md](scripts/2026-12-05_production-tool-index-animated-gallery.md) |
 | 2026-12-05 | 三个趣味片头设计合集（魔法师 / 公益舞蹈儿童 / 卷卷梦幻字体） | 不煎蛋 | 片头设计 / 字体设计 / 手写字 / 题字 / 视觉风格案例 | 合集展示、三种风格方向、手写字、梦幻配色、发光质感、趣味片头 | [scripts/2026-12-05_opening-title-design-collection.md](scripts/2026-12-05_opening-title-design-collection.md) |
 | 2026-12-05 | VEGGIE RUSH｜暴躁蔬菜小队完整 IP 作品（菜菜暴走记） | 苦荞片 | IP 设计 / 原创插画 / 角色设定 / 配色卡 / 周边样机 | 小队群像、性格化角色、线稿上色流程、配色规范、落地样机、连载收官 | [scripts/2026-12-05_veggie-rush-ip-character-set.md](scripts/2026-12-05_veggie-rush-ip-character-set.md) |
+| 2026-12-05 | ［高级感］素材旋转动画（剪映剪辑教程） | GAVIN剪辑 | 剪辑教程 / 剪映 / 素材旋转动画 / 高级感运镜表现 | 屏幕演示教程、口播剪辑、旋转动效、高级感画面、剪辑灵感 | [scripts/2026-12-05_material-rotation-anim-capcut.md](scripts/2026-12-05_material-rotation-anim-capcut.md) |
