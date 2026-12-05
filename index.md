@@ -23,3 +23,4 @@
 | 2026-12-05 | VEGGIE RUSH｜暴躁蔬菜小队完整 IP 作品（菜菜暴走记） | 苦荞片 | IP 设计 / 原创插画 / 角色设定 / 配色卡 / 周边样机 | 小队群像、性格化角色、线稿上色流程、配色规范、落地样机、连载收官 | [scripts/2026-12-05_veggie-rush-ip-character-set.md](scripts/2026-12-05_veggie-rush-ip-character-set.md) |
 | 2026-12-05 | ［高级感］素材旋转动画（剪映剪辑教程） | GAVIN剪辑 | 剪辑教程 / 剪映 / 素材旋转动画 / 高级感运镜表现 | 屏幕演示教程、口播剪辑、旋转动效、高级感画面、剪辑灵感 | [scripts/2026-12-05_material-rotation-anim-capcut.md](scripts/2026-12-05_material-rotation-anim-capcut.md) |
 | 2026-12-05 | 扁平插画海报教程：从风格参考到动态转场 | 大白菜Cab8age | 海报设计 / 扁平插画 / 排版 / 动态海报 / 工具管线 | 粗描边扁平插画、几何造型、灯箱发光、文案排版、亚克力质感、转场动态 | [scripts/2026-12-05_flat-illustration-poster-tutorial.md](scripts/2026-12-05_flat-illustration-poster-tutorial.md) |
+| 2026-12-05 | 风过瓦檐｜像素风立体书治愈动画（原创动画作品） | 寻辰沐雨 | 原创动画 / 像素动画 / 立体书动画 / 治愈系视觉作品 | 像素风、立体书结构、瓦檐意象、治愈氛围、原创短片 | [scripts/2026-12-05_pixel-pop-up-book-animation-feng-guo-wa-yan.md](scripts/2026-12-05_pixel-pop-up-book-animation-feng-guo-wa-yan.md) |
