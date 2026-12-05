@@ -8,3 +8,4 @@
 | 2026-12-05 | AI接管CDR图片转矢量实操教程 | 阿静同学 | AI 工具 / 平面设计 / CDR 矢量转绘 | 实操教程、分点讲解、效率实测、工作流 | [scripts/2026-12-05_ai-cdr-image-to-vector.md](scripts/2026-12-05_ai-cdr-image-to-vector.md) |
 | 2026-12-05 | Google Antigravity 反重力最全注册登录与使用教程 | 顺哥又懂了 | AI 工具 / 账号注册排障 / 反重力使用教程 | 保姆级教程、问题逐条击破、分点讲解、踩坑实录 | [scripts/2026-12-05_antigravity-full-setup-guide.md](scripts/2026-12-05_antigravity-full-setup-guide.md) |
 | 2026-12-05 | 做PPT的底层逻辑，让课件脱胎换骨 | 数字游牧人Samuel | AI 工具 / PPT 课件 / 豆包工作流 | 方法论拆解、案例演示、工作流、公式化表达 | [scripts/2026-12-05_ppt-underlying-logic.md](scripts/2026-12-05_ppt-underlying-logic.md) |
+| 2026-12-05 | 用AI做视频风格说不清？5个开源风格库 | AI骑士熊猫君 | AI 工具 / AI 视频 / 风格参考库 | 工具盘点、分库讲解、参考驱动、工作流建议 | [scripts/2026-12-05_ai-video-open-style-libraries.md](scripts/2026-12-05_ai-video-open-style-libraries.md) |
