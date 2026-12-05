@@ -16,3 +16,4 @@
 | 2026-12-05 | 混元 3D 建模：开源建模-骨架-动画 Skill 图文分享 | JCGame | AI 建模 / 混元 3D / Blender / Skill 工作流 | 开源 Skill、建模骨架动画、积分成本、模型精度、新手建模 | [scripts/2026-12-05_hunyuan3d-open-source-modeling-skill.md](scripts/2026-12-05_hunyuan3d-open-source-modeling-skill.md) |
 | 2026-12-05 | 设计灵感｜4 个网站让设计高级感 ×10 | 老哈Javier | 设计资源 / UI 设计 / 灵感网站 / 字体与图表工具 | 网站盘点、评分推荐、工具清单、审美积累、分点讲解 | [scripts/2026-12-05_design-inspiration-4-websites.md](scripts/2026-12-05_design-inspiration-4-websites.md) |
 | 2026-12-05 | 把看不见的品牌设计理念变成可交互官网：豆包工作台 Skill 流程 | Ak007设计师 | 品牌设计 / AI 工作流 / 豆包工作台 / 交互网页 / 设计提案 | Skill 流程、品牌理念可视化、交互官网、提案 PPT、分步骤操作、案例演示 | [scripts/2026-12-05_brand-idea-to-interactive-site-skill.md](scripts/2026-12-05_brand-idea-to-interactive-site-skill.md) |
+| 2026-12-05 | 15 个网页动效项目拆解：运动图解与五种控制方式 | P.p | 网页动效 / UI 动效 / 运动图解 / 前端动画原理 | 动效拆解、运动图解、参数对应、工具栈说明、案例精选 | [scripts/2026-12-05_web-motion-graphic-breakdown.md](scripts/2026-12-05_web-motion-graphic-breakdown.md) |
