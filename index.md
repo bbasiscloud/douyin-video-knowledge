@@ -57,3 +57,4 @@
 | 2026-12-10 | 学术论文修改方法论：降低 AI 率指令 | 厄加特特 | 学术写作 / ChatGPT 提示词 / 论文修改 / 文献综述 | 句式拆解、动宾控制、信息扩充、因果关系、文献综述、18 项交付自查 | [scripts/2026-12-10_academic-paper-rewrite-ai-rate-prompt.md](scripts/2026-12-10_academic-paper-rewrite-ai-rate-prompt.md) |
 | 2026-12-03 | 电影感字体 Skill 提示词提取 | 是鼠鼠我呀 | AI 字体设计 / Skill 调用 / 海报标题 / 手写字体提示词 | 技能上传、斜杠调用、背景图参考、案例选择、五段字体风格提示词、动态海报衔接 | [scripts/2026-12-03_movie-font-skill-prompt-extraction.md](scripts/2026-12-03_movie-font-skill-prompt-extraction.md) |
 | 2026-12-10 | 《太极之眼》代码文字粒子视觉解析 | Prome | 代码视觉艺术 / 文字粒子 / 太极意象 / 生成式动画 | 太极、眼睛、自然词境、代码隧道、花瓣曼陀罗、红黑白配色、可复用复刻简报 | [scripts/2026-12-10_taiji-eye-code-visual-art.md](scripts/2026-12-10_taiji-eye-code-visual-art.md) |
+| 2026-12-09 | AI 打戏拳拳到肉：攻防镜头清单工作流 | 画笔 | AI 视频 / 动作戏 / 提示词 / 镜头清单 / 参考图工作流 | 出招—受击—反击、受力三要素、角色场景资产、视频节点、局部重拍、可复用 prompt 骨架 | [scripts/2026-12-09_ai-fight-scene-prompt-workflow.md](scripts/2026-12-09_ai-fight-scene-prompt-workflow.md) |
