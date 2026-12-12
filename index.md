@@ -59,3 +59,4 @@
 | 2026-12-10 | 《太极之眼》代码文字粒子视觉解析 | Prome | 代码视觉艺术 / 文字粒子 / 太极意象 / 生成式动画 | 太极、眼睛、自然词境、代码隧道、花瓣曼陀罗、红黑白配色、可复用复刻简报 | [scripts/2026-12-10_taiji-eye-code-visual-art.md](scripts/2026-12-10_taiji-eye-code-visual-art.md) |
 | 2026-12-09 | AI 打戏拳拳到肉：攻防镜头清单工作流 | 画笔 | AI 视频 / 动作戏 / 提示词 / 镜头清单 / 参考图工作流 | 出招—受击—反击、受力三要素、角色场景资产、视频节点、局部重拍、可复用 prompt 骨架 | [scripts/2026-12-09_ai-fight-scene-prompt-workflow.md](scripts/2026-12-09_ai-fight-scene-prompt-workflow.md) |
 | 2026-11-27 | 【打戏分镜】大场面设计：《黑天鹅》芭蕾与《一代宗师》八卦的线条逻辑 | 姜一齐 | 打戏分镜 / 动作场面设计 / 电影拉片 | 线条运动、脊柱外化、靠旗辫子旗袍长衫、群像统一色块、场景透视线、帷幔替代人海、小空间大场面 | [scripts/2026-11-27_fight-storyboard-black-swan-grandmaster.md](scripts/2026-11-27_fight-storyboard-black-swan-grandmaster.md) |
+| 2026-09-26 | 英国求职简历 CV 拆解：三个月上岸的模块顺序与写法 | 泗十泗444 | 英国求职 / CV / 简历优化 / 面试准备 | 联系方式与 LinkedIn、Summary、技能、实习量化、项目经历、教育后置、兴趣语言、JD 关键词匹配 | [scripts/2026-09-26_uk-cv-resume-breakdown.md](scripts/2026-09-26_uk-cv-resume-breakdown.md) |
