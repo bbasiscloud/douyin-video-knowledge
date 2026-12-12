@@ -58,3 +58,4 @@
 | 2026-12-03 | 电影感字体 Skill 提示词提取 | 是鼠鼠我呀 | AI 字体设计 / Skill 调用 / 海报标题 / 手写字体提示词 | 技能上传、斜杠调用、背景图参考、案例选择、五段字体风格提示词、动态海报衔接 | [scripts/2026-12-03_movie-font-skill-prompt-extraction.md](scripts/2026-12-03_movie-font-skill-prompt-extraction.md) |
 | 2026-12-10 | 《太极之眼》代码文字粒子视觉解析 | Prome | 代码视觉艺术 / 文字粒子 / 太极意象 / 生成式动画 | 太极、眼睛、自然词境、代码隧道、花瓣曼陀罗、红黑白配色、可复用复刻简报 | [scripts/2026-12-10_taiji-eye-code-visual-art.md](scripts/2026-12-10_taiji-eye-code-visual-art.md) |
 | 2026-12-09 | AI 打戏拳拳到肉：攻防镜头清单工作流 | 画笔 | AI 视频 / 动作戏 / 提示词 / 镜头清单 / 参考图工作流 | 出招—受击—反击、受力三要素、角色场景资产、视频节点、局部重拍、可复用 prompt 骨架 | [scripts/2026-12-09_ai-fight-scene-prompt-workflow.md](scripts/2026-12-09_ai-fight-scene-prompt-workflow.md) |
+| 2026-11-27 | 【打戏分镜】大场面设计：《黑天鹅》芭蕾与《一代宗师》八卦的线条逻辑 | 姜一齐 | 打戏分镜 / 动作场面设计 / 电影拉片 | 线条运动、脊柱外化、靠旗辫子旗袍长衫、群像统一色块、场景透视线、帷幔替代人海、小空间大场面 | [scripts/2026-11-27_fight-storyboard-black-swan-grandmaster.md](scripts/2026-11-27_fight-storyboard-black-swan-grandmaster.md) |
