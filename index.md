@@ -62,3 +62,4 @@
 | 2026-12-09 | AI 打戏拳拳到肉：攻防镜头清单工作流 | 画笔 | AI 视频 / 动作戏 / 提示词 / 镜头清单 / 参考图工作流 | 出招—受击—反击、受力三要素、角色场景资产、视频节点、局部重拍、可复用 prompt 骨架 | [scripts/2026-12-09_ai-fight-scene-prompt-workflow.md](scripts/2026-12-09_ai-fight-scene-prompt-workflow.md) |
 | 2026-11-27 | 【打戏分镜】大场面设计：《黑天鹅》芭蕾与《一代宗师》八卦的线条逻辑 | 姜一齐 | 打戏分镜 / 动作场面设计 / 电影拉片 | 线条运动、脊柱外化、靠旗辫子旗袍长衫、群像统一色块、场景透视线、帷幔替代人海、小空间大场面 | [scripts/2026-11-27_fight-storyboard-black-swan-grandmaster.md](scripts/2026-11-27_fight-storyboard-black-swan-grandmaster.md) |
 | 2026-09-26 | 英国求职简历 CV 拆解：三个月上岸的模块顺序与写法 | 泗十泗444 | 英国求职 / CV / 简历优化 / 面试准备 | 联系方式与 LinkedIn、Summary、技能、实习量化、项目经历、教育后置、兴趣语言、JD 关键词匹配 | [scripts/2026-09-26_uk-cv-resume-breakdown.md](scripts/2026-09-26_uk-cv-resume-breakdown.md) |
+| 2026-12-05 | 终于有人把镜头组接公式讲明白了！（两短一长 / 多短一长） | 泡芙教剪辑🧁 | 剪辑教程 / 镜头组接 / 剪辑思维 / 节奏控制 | 两短一长公式、短切快转长留慢收、小景别快切与大景别收尾、多短一长延伸、旅拍案例、节奏呼吸感 | [scripts/2026-12-05_shot-connection-formula-editing.md](scripts/2026-12-05_shot-connection-formula-editing.md) |
