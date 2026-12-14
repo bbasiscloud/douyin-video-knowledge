@@ -72,6 +72,7 @@
 | 2026-12-13 | AI动漫打戏资产怎么生：角色/场景锁定与最小可执行管线（SAYLESS 武士斗狼拆解） | SAYLESS | AI 视频 / AI 漫剧资产 / 角色一致性 | 三视图+主体库、场景光色与服装锁定、分镜静帧先行、单图/首尾帧/全能参考、局部重拍、特效后期、资产失败诊断表、第一天验收清单与整改清单 | [scripts/2026-12-13_ai-anime-assets-workflow.md](scripts/2026-12-13_ai-anime-assets-workflow.md) |
 | 2026-12-14 | 「随便几句提示词自己跑」的地铁异能打斗短片：提示词未公开的成片拆解 | 希望在田野上 | AI 视频 / AI 动画 / 动作打斗 / 提示词实测 | 鳄鱼男×女高中生、冷绿地铁、金色法阵与空间折叠、一键成片自述、可见提示词/模型/参数均未公开、评论需登录、「可灵」仅为搜索联想 | [scripts/2026-12-14_ai-prompt-test-progress.md](scripts/2026-12-14_ai-prompt-test-progress.md) |
 | 2026-12-12 | 「审美日更」自动搜集汇报工作流拆解：适合任何 dot 和 bot 的自进化审美素材库 | 月的第三色 | AI 工作流 / 审美积累 / 素材采集 / Eagle 归档 | 每日09:00定时50图、多平台检索、六维打分（主体/环境/光影/氛围/构图/风格）、合格保留低分淘汰、Eagle 8 文件夹归档、50格网格墙日报；dot 定时任务与 Eagle API 已核实；源码/提示词/数据源未公开，视频由哈吉米生成或为概念演示 | [scripts/2026-12-12_aesthetic-daily-auto-collection-bot.md](scripts/2026-12-12_aesthetic-daily-auto-collection-bot.md) |
+| 2026-12-14 | GPT-6.3 Astra 官方发布视频的六个 AI 创作方法（Ak007设计师） | Ak007设计师 | AI 视频制作 / GPT-6.3 Astra / Codex 工作流 | 六方法拆解（逆向拆解、跨模型视觉指导、多Agent并行、自主审查闭环、多维专家协同、能力资产化）、持续模式与时间预算、视频理解自查帧率、BPM分轨音乐、HyperFrames组件库；六法为作者归纳非官方框架，具体token/时长为二手转述，Prompt与工程文件未公开 | [scripts/2026-12-14_openai-gpt63-workflow.md](scripts/2026-12-14_openai-gpt63-workflow.md) |
 
 ## 设计素材库（海报 / 视觉日更）
 
