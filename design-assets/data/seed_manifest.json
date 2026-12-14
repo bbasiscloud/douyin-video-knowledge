@@ -1,0 +1,30 @@
+[
+  {
+    "source": "pinterest",
+    "title": "示例：手动导入的 Pinterest Pin（不可达降级样例）",
+    "author": "",
+    "page_url": "https://pinterest.com/pin/999999999999999999/",
+    "image_url": "https://i.pinimg.com/originals/99/99/99/999999999999999999.jpg",
+    "tags": ["poster", "manual-import"],
+    "palette": [],
+    "composition": "待人工补充",
+    "poster_scenario": "待人工补充",
+    "borrowable_points": "待人工补充",
+    "license": "未知 —— 仅记录来源链接，使用前需人工核实授权",
+    "note": "环境内 pinterest.com / i.pinimg.com 超时不可达；本条用于验证 metadata_only 降级路径。"
+  },
+  {
+    "source": "generic",
+    "title": "示例：不可达图片链接（非图片/失败降级样例）",
+    "author": "",
+    "page_url": "https://example.com/non-existent-page",
+    "image_url": "https://example.com/non-existent-image.png",
+    "tags": ["layout", "fallback"],
+    "palette": [],
+    "composition": "待人工补充",
+    "poster_scenario": "待人工补充",
+    "borrowable_points": "待人工补充",
+    "license": "未知",
+    "note": "用于验证下载失败时 status=metadata_only，仅保留链接元数据。"
+  }
+]

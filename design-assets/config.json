@@ -1,0 +1,26 @@
+{
+  "keywords": ["poster", "typography", "minimal", "color", "layout", "illustration", "brand", "composition"],
+  "thumbnail_max_width": 800,
+  "jpeg_quality": 80,
+  "max_download_bytes": 8388608,
+  "request_timeout_seconds": 15,
+  "rate_interval_seconds": 1.0,
+  "user_agent": "DesignAssetCurator/1.0 (+local personal collection; respectful public-asset fetch; contact: local-user)",
+  "allow_original_download": false,
+  "paths": {
+    "assets": "assets",
+    "notes": "notes",
+    "state": "state",
+    "metadata": "metadata.jsonl",
+    "index": "index.md",
+    "manifest": "data/seed_manifest.json"
+  },
+  "transparency": {
+    "png_transparent_background": "white",
+    "note": "PNG 透明背景统一填充白底后导出 JPEG；此选择会在素材笔记中注明。"
+  },
+  "unsplash": {
+    "api_key_env": "UNSPLASH_ACCESS_KEY",
+    "note": "Unsplash 官方 API key 仅从环境变量读取；未设置时 unsplash 适配器跳过并提示，不使用硬编码密钥。"
+  }
+}

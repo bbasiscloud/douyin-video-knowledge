@@ -72,3 +72,15 @@
 | 2026-12-13 | AI动漫打戏资产怎么生：角色/场景锁定与最小可执行管线（SAYLESS 武士斗狼拆解） | SAYLESS | AI 视频 / AI 漫剧资产 / 角色一致性 | 三视图+主体库、场景光色与服装锁定、分镜静帧先行、单图/首尾帧/全能参考、局部重拍、特效后期、资产失败诊断表、第一天验收清单与整改清单 | [scripts/2026-12-13_ai-anime-assets-workflow.md](scripts/2026-12-13_ai-anime-assets-workflow.md) |
 | 2026-12-14 | 「随便几句提示词自己跑」的地铁异能打斗短片：提示词未公开的成片拆解 | 希望在田野上 | AI 视频 / AI 动画 / 动作打斗 / 提示词实测 | 鳄鱼男×女高中生、冷绿地铁、金色法阵与空间折叠、一键成片自述、可见提示词/模型/参数均未公开、评论需登录、「可灵」仅为搜索联想 | [scripts/2026-12-14_ai-prompt-test-progress.md](scripts/2026-12-14_ai-prompt-test-progress.md) |
 | 2026-12-12 | 「审美日更」自动搜集汇报工作流拆解：适合任何 dot 和 bot 的自进化审美素材库 | 月的第三色 | AI 工作流 / 审美积累 / 素材采集 / Eagle 归档 | 每日09:00定时50图、多平台检索、六维打分（主体/环境/光影/氛围/构图/风格）、合格保留低分淘汰、Eagle 8 文件夹归档、50格网格墙日报；dot 定时任务与 Eagle API 已核实；源码/提示词/数据源未公开，视频由哈吉米生成或为概念演示 | [scripts/2026-12-12_aesthetic-daily-auto-collection-bot.md](scripts/2026-12-12_aesthetic-daily-auto-collection-bot.md) |
+
+## 设计素材库（海报 / 视觉日更）
+
+独立素材库位于 [`design-assets/`](design-assets/)：按日归档压缩缩略图、主色板、Markdown 笔记与 JSON 元数据，支持按 pin/URL 去重、幂等重跑与下载失败的元数据降级。
+
+| 日期 | 版本说明 | 条目 | 素材索引 | 合规调研 |
+| --- | --- | --- | --- | --- |
+| 2026-12-14 | 最小可运行版：Picsum 公开图源端到端验证（12 张缩略图）+ Pinterest 手动 URL 导入与不可达降级（2 条仅元数据）；共 14 条 | 14 | [design-assets/index.md](design-assets/index.md) | [来源与版权边界](design-assets/docs/source-policy.md) |
+
+- 运行：`cd design-assets && python3 scripts/collect_design_assets.py --fetch-picsum 12`（失败条目可加 `--retry-failed` 重试）。
+- 边界：不登录、不用 Cookie、不绕风控、不批量抓取高清原图；Pinterest 在当前网络不可达，仅支持清单内主动提供的 URL 元数据导入；Unsplash 检索需通过环境变量 `UNSPLASH_ACCESS_KEY` 配置官方 API Key。
+- 定时：仅提供 `design-assets/scripts/run_daily.sh` 与 crontab 示例，不自动创建定时任务。

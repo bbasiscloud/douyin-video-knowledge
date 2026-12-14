@@ -36,3 +36,18 @@
 1. 克隆仓库到本地：`git clone <仓库地址>`
 2. 定期拉取（示例每 30 分钟）：把 `pull_and_learn.sh` 加入 cron
 3. 让 Codex / 反重力读取 `scripts/` 目录，提炼模板或仿写脚本
+
+## 设计素材库（海报 / 视觉日更）
+
+[`design-assets/`](design-assets/) 是独立的设计师灵感素材库：按日保存压缩缩略图、主色板、Markdown 笔记与 JSON 元数据，支持去重、幂等重跑和下载失败降级。
+
+```bash
+cd design-assets
+pip install pillow requests
+python3 scripts/collect_design_assets.py --fetch-picsum 12   # 采集并重建索引
+```
+
+- 素材索引：[`design-assets/index.md`](design-assets/index.md)
+- 来源与版权边界：[`design-assets/docs/source-policy.md`](design-assets/docs/source-policy.md)
+- 合规原则：不登录、不绕风控、不批量抓取高清原图；Pinterest 仅支持手动提交 URL 的元数据导入，Unsplash 检索需 `UNSPLASH_ACCESS_KEY`。
+- 定时日更：参考 `design-assets/README.md` 中的 crontab 示例与 `scripts/run_daily.sh`，需自行配置。

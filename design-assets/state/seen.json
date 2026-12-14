@@ -1,0 +1,131 @@
+{
+  "pinterest|https://pinterest.com/pin/999999999999999999": {
+    "source": "pinterest",
+    "page_url": "https://pinterest.com/pin/999999999999999999",
+    "id": "",
+    "status": "metadata_only",
+    "thumbnail_path": "",
+    "note_path": "notes/2026-12-14_pinterest-pin.md",
+    "date": "2026-12-14",
+    "error": "ReadTimeout: HTTPSConnectionPool(host='i.pinimg.com', port=443): Read timed out. (read timeout=15)"
+  },
+  "generic|https://example.com/non-existent-page": {
+    "source": "generic",
+    "page_url": "https://example.com/non-existent-page",
+    "id": "",
+    "status": "metadata_only",
+    "thumbnail_path": "",
+    "note_path": "notes/2026-12-14_generic-https-example-com-non-existent-page.md",
+    "date": "2026-12-14",
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://example.com/non-existent-image.png"
+  },
+  "picsum|https://unsplash.com/photos/yC-Yzbqy7PY": {
+    "source": "picsum",
+    "page_url": "https://unsplash.com/photos/yC-Yzbqy7PY",
+    "id": "0",
+    "status": "downloaded",
+    "thumbnail_path": "assets/picsum/2026-12-14/picsum-photo-0.jpg",
+    "note_path": "notes/2026-12-14_picsum-photo-0.md",
+    "date": "2026-12-14"
+  },
+  "picsum|https://unsplash.com/photos/LNRyGwIJr5c": {
+    "source": "picsum",
+    "page_url": "https://unsplash.com/photos/LNRyGwIJr5c",
+    "id": "1",
+    "status": "downloaded",
+    "thumbnail_path": "assets/picsum/2026-12-14/picsum-photo-1.jpg",
+    "note_path": "notes/2026-12-14_picsum-photo-1.md",
+    "date": "2026-12-14"
+  },
+  "picsum|https://unsplash.com/photos/N7XodRrbzS0": {
+    "source": "picsum",
+    "page_url": "https://unsplash.com/photos/N7XodRrbzS0",
+    "id": "2",
+    "status": "downloaded",
+    "thumbnail_path": "assets/picsum/2026-12-14/picsum-photo-2.jpg",
+    "note_path": "notes/2026-12-14_picsum-photo-2.md",
+    "date": "2026-12-14"
+  },
+  "picsum|https://unsplash.com/photos/Dl6jeyfihLk": {
+    "source": "picsum",
+    "page_url": "https://unsplash.com/photos/Dl6jeyfihLk",
+    "id": "3",
+    "status": "downloaded",
+    "thumbnail_path": "assets/picsum/2026-12-14/picsum-photo-3.jpg",
+    "note_path": "notes/2026-12-14_picsum-photo-3.md",
+    "date": "2026-12-14"
+  },
+  "picsum|https://unsplash.com/photos/y83Je1OC6Wc": {
+    "source": "picsum",
+    "page_url": "https://unsplash.com/photos/y83Je1OC6Wc",
+    "id": "4",
+    "status": "downloaded",
+    "thumbnail_path": "assets/picsum/2026-12-14/picsum-photo-4.jpg",
+    "note_path": "notes/2026-12-14_picsum-photo-4.md",
+    "date": "2026-12-14",
+    "error": ""
+  },
+  "picsum|https://unsplash.com/photos/LF8gK8-HGSg": {
+    "source": "picsum",
+    "page_url": "https://unsplash.com/photos/LF8gK8-HGSg",
+    "id": "5",
+    "status": "downloaded",
+    "thumbnail_path": "assets/picsum/2026-12-14/picsum-photo-5.jpg",
+    "note_path": "notes/2026-12-14_picsum-photo-5.md",
+    "date": "2026-12-14"
+  },
+  "picsum|https://unsplash.com/photos/tAKXap853rY": {
+    "source": "picsum",
+    "page_url": "https://unsplash.com/photos/tAKXap853rY",
+    "id": "6",
+    "status": "downloaded",
+    "thumbnail_path": "assets/picsum/2026-12-14/picsum-photo-6.jpg",
+    "note_path": "notes/2026-12-14_picsum-photo-6.md",
+    "date": "2026-12-14"
+  },
+  "picsum|https://unsplash.com/photos/BbQLHCpVUqA": {
+    "source": "picsum",
+    "page_url": "https://unsplash.com/photos/BbQLHCpVUqA",
+    "id": "7",
+    "status": "downloaded",
+    "thumbnail_path": "assets/picsum/2026-12-14/picsum-photo-7.jpg",
+    "note_path": "notes/2026-12-14_picsum-photo-7.md",
+    "date": "2026-12-14"
+  },
+  "picsum|https://unsplash.com/photos/xII7efH1G6o": {
+    "source": "picsum",
+    "page_url": "https://unsplash.com/photos/xII7efH1G6o",
+    "id": "8",
+    "status": "downloaded",
+    "thumbnail_path": "assets/picsum/2026-12-14/picsum-photo-8.jpg",
+    "note_path": "notes/2026-12-14_picsum-photo-8.md",
+    "date": "2026-12-14"
+  },
+  "picsum|https://unsplash.com/photos/ABDTiLqDhJA": {
+    "source": "picsum",
+    "page_url": "https://unsplash.com/photos/ABDTiLqDhJA",
+    "id": "9",
+    "status": "downloaded",
+    "thumbnail_path": "assets/picsum/2026-12-14/picsum-photo-9.jpg",
+    "note_path": "notes/2026-12-14_picsum-photo-9.md",
+    "date": "2026-12-14"
+  },
+  "picsum|https://unsplash.com/photos/6J--NXulQCs": {
+    "source": "picsum",
+    "page_url": "https://unsplash.com/photos/6J--NXulQCs",
+    "id": "10",
+    "status": "downloaded",
+    "thumbnail_path": "assets/picsum/2026-12-14/picsum-photo-10.jpg",
+    "note_path": "notes/2026-12-14_picsum-photo-10.md",
+    "date": "2026-12-14"
+  },
+  "picsum|https://unsplash.com/photos/Cm7oKel-X2Q": {
+    "source": "picsum",
+    "page_url": "https://unsplash.com/photos/Cm7oKel-X2Q",
+    "id": "11",
+    "status": "downloaded",
+    "thumbnail_path": "assets/picsum/2026-12-14/picsum-photo-11.jpg",
+    "note_path": "notes/2026-12-14_picsum-photo-11.md",
+    "date": "2026-12-14"
+  }
+}
