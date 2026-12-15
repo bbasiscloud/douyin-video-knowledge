@@ -75,6 +75,7 @@
 | 2026-12-14 | GPT-6.3 Astra 官方发布视频的六个 AI 创作方法（Ak007设计师） | Ak007设计师 | AI 视频制作 / GPT-6.3 Astra / Codex 工作流 | 六方法拆解（逆向拆解、跨模型视觉指导、多Agent并行、自主审查闭环、多维专家协同、能力资产化）、持续模式与时间预算、视频理解自查帧率、BPM分轨音乐、HyperFrames组件库；六法为作者归纳非官方框架，具体token/时长为二手转述，Prompt与工程文件未公开 | [scripts/2026-12-14_openai-gpt63-workflow.md](scripts/2026-12-14_openai-gpt63-workflow.md) |
 | 2026-12-14 | 顶级文笔（三）：白描，如何让文字松弛有力（尘三昧） | 尘三昧 | 写作方法 / 白描 / 鲁迅作品细读 / 文笔训练 | 写人物抓辨识度最高的有效细节（藤野先生）、写情感有心无痕与克制留白（项脊轩志枇杷树、木犹如此）、写批判不写判词用细节折射环境制度与集体无意识（祝福：鲁四老爷皱眉、柳妈劝告、知识分子支吾）、极简性与真实性、结尾挑战“白描一个具体的人”；ASR+OCR双通道，古文引文已外部核对，评论仅网页可见部分 | [scripts/2026-12-14_baimiao-relaxed-powerful-writing.md](scripts/2026-12-14_baimiao-relaxed-powerful-writing.md) |
 | 2026-12-15 | 动漫夸张+真人写实：可灵4.5 Preview 城中村打戏短片拆解（FunSkill@iooi） | FunSkill@iooi | AI 视频 / 可灵4.5 / 风格融合 / 动作设计 | 写实身体与城中村环境上叠加卡通大眼/鼓腮/炸毛、速度线、多重残影、拟声字“砰”与红色能量轨迹；低角度冲刺、俯拍屋顶、航拍规模、暖金逆光；时长45.6秒，作者评论区自述“AI做的”“动漫夸张+真人写实”；原提示词/分镜/工程文件未公开，“送提示词”领取方式未在免登录页面核实，评论仅部分可见 | [scripts/2026-12-15_anime-exaggeration-realism-fusion.md](scripts/2026-12-15_anime-exaggeration-realism-fusion.md) |
+| 2026-12-15 | 【中文配音】C++搭配GPT-6.3 Astra AI视频流程（脑袋发芽转载 Chase AI《C++ Motion Guide》WHITEOUT） | 脑袋发芽（转载 Chase AI） | AI 视频 / C++ 灰盒 / GPT-6.3 Astra / 工作流 | 镜头清单→C++灰盒→参考图→视频Prompt→低清草稿修复+FFmpeg拼接；WHITEOUT 11镜25秒600帧；单台Windows基准C++比Three.js省时29%/成本低36%、比Blender省时38%/成本低53%；Astra在Codex写C++，最终画面由HappyWan经Higgsfield生成；命令与Prompt来自开源仓库cth9191/cpp-motion-guide，WHITEOUT生产源码与API配置未公开；评论仅部分可见 | [scripts/2026-12-15_cpp-gpt63-astra-motion-guide.md](scripts/2026-12-15_cpp-gpt63-astra-motion-guide.md) |
 
 ## 设计素材库（海报 / 视觉日更）
 
