@@ -78,6 +78,8 @@
 | 2026-12-15 | 【中文配音】C++搭配GPT-6.3 Astra AI视频流程（脑袋发芽转载 Chase AI《C++ Motion Guide》WHITEOUT） | 脑袋发芽（转载 Chase AI） | AI 视频 / C++ 灰盒 / GPT-6.3 Astra / 工作流 | 镜头清单→C++灰盒→参考图→视频Prompt→低清草稿修复+FFmpeg拼接；WHITEOUT 11镜25秒600帧；单台Windows基准C++比Three.js省时29%/成本低36%、比Blender省时38%/成本低53%；Astra在Codex写C++，最终画面由HappyWan经Higgsfield生成；命令与Prompt来自开源仓库cth9191/cpp-motion-guide，WHITEOUT生产源码与API配置未公开；评论仅部分可见 | [scripts/2026-12-15_cpp-gpt63-astra-motion-guide.md](scripts/2026-12-15_cpp-gpt63-astra-motion-guide.md) |
 | 2026-12-15 | Codex 30″跑通3张竞赛展板？武汉早餐品牌「过早接力队」三册展板画面核查 | 执笔有术AIGC | 平面设计 / AI设计 / 竞赛展板 / 品牌VI / Codex（标题声称） | 三画板分册（品牌视觉/包装餐具/门店导视）、品牌概念-标志-六色-IP角色-街巷元素-插画长卷-包装样机-导视系统；仅见Illustrator成品与延时展示，Codex机制/提示词/脚本/导出格式未展示，30秒为剪辑声称，课程资料私域付费未公开，评论需登录 | [scripts/2026-12-15_codex-competition-boards.md](scripts/2026-12-15_codex-competition-boards.md) |
 
+| 2026-12-16 | 音乐倒放衔接技巧：单音反向混响 + 整段旋律倒放（Jsn摄影 第159集） | Jsn摄影 | 剪辑教程 / 音频处理 / 音乐衔接 / 反向混响 / 旋律倒放 | 人声倒放为胡言乱语；单音反向混响（切断音→留空白→加混响→倒放）实现丝滑入场；整段旋律倒放用于《佤族抗争史》开场不安感与冲突；结语提出"不丝滑"也是有效表达；剪映实操；5首名曲曲名、混响参数、BGM与工程素材未公开；评论仅部分可见 | [scripts/2026-12-16_audio-reverse-transition-edit.md](scripts/2026-12-16_audio-reverse-transition-edit.md) |
+
 ## 设计素材库（海报 / 视觉日更）
 
 独立素材库位于 [`design-assets/`](design-assets/)：按日归档压缩缩略图、主色板、Markdown 笔记与 JSON 元数据，支持按 pin/URL 去重、幂等重跑与下载失败的元数据降级。
