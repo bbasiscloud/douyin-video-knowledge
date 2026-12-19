@@ -88,6 +88,7 @@
 | 2026-11-19 | AI教程｜1分钟学会抄百万博主的剪辑作业（设计师言炎） | 设计师言炎 | AI 剪辑 / Codex / WorkBuddy / 参考视频拆解 / 分镜工作流 | 本地项目文件夹分原始素材、参考影片、输出成品；HyperFrames 动画、FFmpeg 剪接输出、Whisper 字幕、yt-dlp 读取参考片；三到五只同创作者参考片拆解字体、切镜、音效并沉淀风格表；自有素材照表排分镜，调整字幕与视线后出片；完整脚本、工程配置、风格表模板和成片工程未公开 | [scripts/2026-11-19_codex-workbuddy-reference-video-editing-workflow.md](scripts/2026-11-19_codex-workbuddy-reference-video-editing-workflow.md) |
 | 2026-12-16 | 短剧写作：三种高段位角色死亡结局写法（芝芝爱写作🌙） | 芝芝爱写作🌙 | 短剧写作 / 剧情冲突 / 角色死亡结局 / 情绪设计 | 希望最高点被掐灭（未兑现承诺与期待）；误解骂名延迟揭真相，恨意反弹为愧疚；习惯断裂与物是人非的后劲流；前置铺垫角色价值，死亡写空缺而非工具化下线；完整剧本、角色小传和分集大纲未公开 | [scripts/2026-12-16_drama-writing-three-character-death-endings.md](scripts/2026-12-16_drama-writing-three-character-death-endings.md) |
 | 2026-12-18 | 麦田 mdldm-maitian：Agent 驱动的自媒体多平台发布与数据看板 | 西西西西西西西西西西西西西西西西西西西西西西 | 自媒体工具 / AI Agent / 多平台分发 / 发布助手 / 数据看板 / 开源项目 | Agent 指令“整理发布”；自动填标题、简介、话题、封面；发布计划与平台状态；七平台数据大屏；国内平台最后一步通常人工确认；仓库 CzzzzzzJ/mdldm-maitian，MIT；完整安装 prompt、授权流程和适配器源码未在视频展示 | [scripts/2026-12-18_maitian-agent-multi-platform-publishing-workbench.md](scripts/2026-12-18_maitian-agent-multi-platform-publishing-workbench.md) |
+| 2026-12-11 | AIGC 实测：提示词前加影视参考，废片变大片（刺猬星球super-i） | 刺猬星球super-i | AIGC / AI 视频提示词 / 影视参考 / 风格约束 / 分镜语言 | 提示词拆为执行指令（动作、机位、时间点）与风格约束（光线、色彩、表演、氛围）；片名作风格锚点而非上传素材；Skill 按场景推荐参考片；选风格鲜明作品；片名不能替代分镜；完整 Skill、模型参数和工程文件未公开 | [scripts/2026-12-11_aigc-film-reference-prompt-style-constraint.md](scripts/2026-12-11_aigc-film-reference-prompt-style-constraint.md) |
 
 ## 设计素材库（海报 / 视觉日更）
 
