@@ -90,6 +90,7 @@
 | 2026-12-18 | 麦田 mdldm-maitian：Agent 驱动的自媒体多平台发布与数据看板 | 西西西西西西西西西西西西西西西西西西西西西西 | 自媒体工具 / AI Agent / 多平台分发 / 发布助手 / 数据看板 / 开源项目 | Agent 指令“整理发布”；自动填标题、简介、话题、封面；发布计划与平台状态；七平台数据大屏；国内平台最后一步通常人工确认；仓库 CzzzzzzJ/mdldm-maitian，MIT；完整安装 prompt、授权流程和适配器源码未在视频展示 | [scripts/2026-12-18_maitian-agent-multi-platform-publishing-workbench.md](scripts/2026-12-18_maitian-agent-multi-platform-publishing-workbench.md) |
 | 2026-12-11 | AIGC 实测：提示词前加影视参考，废片变大片（刺猬星球super-i） | 刺猬星球super-i | AIGC / AI 视频提示词 / 影视参考 / 风格约束 / 分镜语言 | 提示词拆为执行指令（动作、机位、时间点）与风格约束（光线、色彩、表演、氛围）；片名作风格锚点而非上传素材；Skill 按场景推荐参考片；选风格鲜明作品；片名不能替代分镜；完整 Skill、模型参数和工程文件未公开 | [scripts/2026-12-11_aigc-film-reference-prompt-style-constraint.md](scripts/2026-12-11_aigc-film-reference-prompt-style-constraint.md) |
 | 2026-12-19 | 不写一行 3D：GSAP ScrollTrigger + Lenis 纯几何卡片立体翻面（TTT ise） | TTT ise | 网页动效 / GSAP ScrollTrigger / Lenis / 假 3D / 滚动叙事 / 卡片翻面 | 建筑获奖站 ABOUT 页：大字上方卡片升起，像门一样斜切翻面，内部图片保持平坦，背面撑满全屏；ScrollTrigger 绑定滚动进度，Lenis 平滑滚动；未公开网站 URL、DOM、变换轴、透视缓动、素材与源码；公开 OCR / 口播文本为空 | [scripts/2026-12-19_gsap-scrolltrigger-lenis-fake-3d-card-flip.md](scripts/2026-12-19_gsap-scrolltrigger-lenis-fake-3d-card-flip.md) |
+| 2026-12-17 | 四个有想法的个人网站：作品集叙事与交互概念（冰纪在学AI） | 冰纪在学AI | 个人网站 / 作品集设计 / 网页交互 / 审美积累 / Vibe Coding | Aryan Shah 海底探险 + 手电筒书架；Shelby Kho 手绘书桌 + 访客便签墙；Joe Eitzen 立体地球仪摄影旅行档案；Katherine Hu 灯绳转场 + 歌单式经历；作者用 Codex 将徒步照片改成黑胶山野电台；除 Shelby 外部匹配站点外，其余 URL、技术栈、素材与源码未公开 | [scripts/2026-12-17_four-aesthetic-personal-portfolio-websites.md](scripts/2026-12-17_four-aesthetic-personal-portfolio-websites.md) |
 
 ## 设计素材库（海报 / 视觉日更）
 
