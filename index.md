@@ -98,6 +98,7 @@
 | 2026-12-21 | 36 种 Canvas 文字动效：粒子成字原理与参数化拆解（P.p） | P.p | Canvas / 文字动效 / 前端开发 / 粒子系统 / 像素采样 / Vibe Coding | 第 26 格粒子成字：Canvas 采样文字像素、提取字形内部坐标，分散粒子沿三组螺旋轨迹聚合还原文字；AI 编程时将文字内容、运动轨迹、缓动曲线和时间参数分别定义；36 格完整代码、仓库地址、轨迹公式、粒子数量和其余动效名称未公开；高质量文本仅为背景音乐歌词 | [scripts/2026-12-21_canvas-36-text-animations-particle-lettering.md](scripts/2026-12-21_canvas-36-text-animations-particle-lettering.md) |
 | 2026-12-22 | “穷鬼创作法”：省积分的 AI 短片创作与剪辑思维（伍先生-电影-摄影） | 伍先生-电影-摄影 | AI 短片 / LibTV / Happywan / 分镜 / 剪辑思维 / 低成本创作 / 首尾帧测试 | 页面要点：LibTV 画布 + Happywan 模型，用分镜、特写、声音、动作讲故事；重视场景图和结构；剪辑与深度动作捕捉优化成片；先出 480p 再超分 1080p，同一提示词对比不同模型，剪辑补救不理想素材；MCP 详情返回 NotExist，公开浏览器页面可读取；完整口播、提示词、模型参数和工程文件未公开 | [scripts/2026-12-22_poor-creator-method-ai-shortfilm-workflow.md](scripts/2026-12-22_poor-creator-method-ai-shortfilm-workflow.md) |
 | 2026-12-23 | 对话戏不越轴却显平：3 个耐看构图办法（海鸥的影像码头） | 海鸥的影像码头 | 电影构图 / 对话戏 / 轴线 / 前景遮挡 / 镜面空间 / AI 分镜 / 导演思维 | 三招：相反对角线与反直觉轴线，头部关系线大于身体朝向；暗部前景遮挡，焦外斜向暗影或门框压暗半边并配合推镜；镜面双人空间，镜子放身后、中间或侧面，单镜头保留双方反应；系列拆解 8 部经典电影；电影片名、测验答案、示例机位、提示词模板和口播逐字稿未公开 | [scripts/2026-12-23_dialogue-three-composition-methods-seagull.md](scripts/2026-12-23_dialogue-three-composition-methods-seagull.md) |
+| 2026-12-04 | 海报排版构成图集：阿冲设计便签图文作品 | 阿冲设计便签（课程看主页） | 排版 / 平面设计 / 海报设计 / 构成案例 / 图文图集 | 多图海报案例集；标签为排版、平面设计、海报设计；OCR 提取到 ROBERT CAPA《失焦》摄影书籍海报；正文未逐条标注各图构图法则，其余图片字体、配色、网格、层级和评论正文未提取 | [scripts/2026-12-04_poster-composition-layout-examples-achong.md](scripts/2026-12-04_poster-composition-layout-examples-achong.md) |
 
 ## 设计素材库（海报 / 视觉日更）
 
