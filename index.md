@@ -101,6 +101,7 @@
 | 2026-12-04 | 海报排版构成图集：阿冲设计便签图文作品 | 阿冲设计便签（课程看主页） | 排版 / 平面设计 / 海报设计 / 构成案例 / 图文图集 | 多图海报案例集；标签为排版、平面设计、海报设计；OCR 提取到 ROBERT CAPA《失焦》摄影书籍海报；正文未逐条标注各图构图法则，其余图片字体、配色、网格、层级和评论正文未提取 | [scripts/2026-12-04_poster-composition-layout-examples-achong.md](scripts/2026-12-04_poster-composition-layout-examples-achong.md) |
 | 2026-08-06 | AI 对白提示词万能公式：让 AI 演员表演有“灵魂”（foyege） | foyege | AI 短片 / AI 演员 / 对白设计 / 情绪提示词 / 小云雀 Seedance | 页面章节要点：设计话轮，加入声音重叠和音量变化；判断言语流失，按情绪选择口吃、重复、沉默或改口；悲伤公式为生理泄露 + 自我控制 + 关系目标；在小云雀分层写提示词并安排口吃位置与情绪承接；MCP 详情不可用，完整 5000 字提示词、口播、参数和评论未公开 | [scripts/2026-08-06_ai-dialogue-prompt-formula-foyege.md](scripts/2026-08-06_ai-dialogue-prompt-formula-foyege.md) |
 | 2026-08-12 | 多人群像戏控场：两张图锁站位与场景一致性（foyege 第3集） | foyege | AI 短剧 / 群像戏 / 站位俯视图 / 白模预演 / 运镜预演 / 片段重拍 | 页面章节流程：角色资产、人物站位俯视图、运镜预演、五维提示词、片段重拍；用白模预演和局部重拍降低一镜到底失败成本；“两张图”“三锁”“五维提示词”的完整定义未在公开文本展开，完整提示词和工程文件未公开 | [scripts/2026-08-12_ai-ensemble-scene-position-control-foyege.md](scripts/2026-08-12_ai-ensemble-scene-position-control-foyege.md) |
+| 2026-08-19 | 好莱坞群像控场法：一个提示词 + 俯视图（foyege 第4集） | foyege | AI 短剧 / 群像戏 / 俯视图 / 提示词 / 场景一致性 / 第四面墙 | 标题主张用一个提示词配合俯视图解决多人站位和场景一致性；本页未展示章节摘要、完整提示词、俯视图素材、模型参数或口播；“打破第四面墙”的具体镜头含义未公开，不能与第3集三锁法强行合并 | [scripts/2026-08-19_hollywood-ensemble-control-prompt-topview-foyege.md](scripts/2026-08-19_hollywood-ensemble-control-prompt-topview-foyege.md) |
 
 ## 设计素材库（海报 / 视觉日更）
 
