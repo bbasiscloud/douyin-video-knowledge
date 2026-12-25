@@ -104,6 +104,7 @@
 | 2026-08-19 | 好莱坞群像控场法：一个提示词 + 俯视图（foyege 第4集） | foyege | AI 短剧 / 群像戏 / 俯视图 / 提示词 / 场景一致性 / 第四面墙 | 标题主张用一个提示词配合俯视图解决多人站位和场景一致性；本页未展示章节摘要、完整提示词、俯视图素材、模型参数或口播；“打破第四面墙”的具体镜头含义未公开，不能与第3集三锁法强行合并 | [scripts/2026-08-19_hollywood-ensemble-control-prompt-topview-foyege.md](scripts/2026-08-19_hollywood-ensemble-control-prompt-topview-foyege.md) |
 | 2026-08-21 | 爆款 AI 短剧的顶级结构：从想法到剧本（foyege 第5集） | foyege | AI 编剧 / AI 短剧 / 剧本结构 / 开场情绪 / 异常事件 / 即时目标 / 致命规则 / 现实阻力 / 信息反转 / 未完成答案 / LeaperAI | 页面章节摘要给出六要素公式、世界观融入行动、情绪节拍和前3秒留存；以火葬场女孩收到父亲语音为案例，但完整剧本、提示词、参数和工程文件未公开；评论区讨论强冲突开场与世界观铺垫的平衡 | [scripts/2026-08-21_ai-short-drama-top-structure-foyege.md](scripts/2026-08-21_ai-short-drama-top-structure-foyege.md) |
 | 2026-08-26 | AI 人物“活人感”皮肤：角色资产到视频提示词（foyege 第6集） | foyege | AI 演员 / AI 模特 / 皮肤质感 / 角色资产图 / 六段式皮肤提示词 / 人像调节 / 视频提示词 / Seedream5.0Pro / LIBTV | 页面章节流程：高细节人物模板、物理状态/区域纹理/克制瑕疵/高光分布/光线表情驱动/时间连续性、肤色纹理光影调节、按景别调整视频提示词；完整提示词、参数和工程文件未公开，Seedream5.0Pro 与 LIBTV 仅按页面原文记录 | [scripts/2026-08-26_ai-live-skin-texture-foyege.md](scripts/2026-08-26_ai-live-skin-texture-foyege.md) |
+| 2026-12-22 | LibTV AI 大师公开课第5期：foyege 的 AI 创作“邪修”之道 | LibTV 发布、foyege 主讲 | AI 创作公开课 / 情绪板 / 镜头语言 / 特殊机位 / 白模预演 / 3D-BOX / 音乐先行 / 审美判断力 | 方法包括用 AI 生成素材、把器材名词转成可见画面效果、情绪板定美学、全景资产加摄影机文字控制、方块白模锁构图景深、先剪音乐定情绪；强调 AI 只是工具，审美、判断和经验更关键。高质量文本在结尾处中断，评论接口为空但页面显示 2266 条评论 | [scripts/2026-12-22_libtv-ai-masterclass-ep5-foyege.md](scripts/2026-12-22_libtv-ai-masterclass-ep5-foyege.md) |
 
 ## 设计素材库（海报 / 视觉日更）
 
