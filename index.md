@@ -99,6 +99,7 @@
 | 2026-12-22 | “穷鬼创作法”：省积分的 AI 短片创作与剪辑思维（伍先生-电影-摄影） | 伍先生-电影-摄影 | AI 短片 / LibTV / Happywan / 分镜 / 剪辑思维 / 低成本创作 / 首尾帧测试 | 页面要点：LibTV 画布 + Happywan 模型，用分镜、特写、声音、动作讲故事；重视场景图和结构；剪辑与深度动作捕捉优化成片；先出 480p 再超分 1080p，同一提示词对比不同模型，剪辑补救不理想素材；MCP 详情返回 NotExist，公开浏览器页面可读取；完整口播、提示词、模型参数和工程文件未公开 | [scripts/2026-12-22_poor-creator-method-ai-shortfilm-workflow.md](scripts/2026-12-22_poor-creator-method-ai-shortfilm-workflow.md) |
 | 2026-12-23 | 对话戏不越轴却显平：3 个耐看构图办法（海鸥的影像码头） | 海鸥的影像码头 | 电影构图 / 对话戏 / 轴线 / 前景遮挡 / 镜面空间 / AI 分镜 / 导演思维 | 三招：相反对角线与反直觉轴线，头部关系线大于身体朝向；暗部前景遮挡，焦外斜向暗影或门框压暗半边并配合推镜；镜面双人空间，镜子放身后、中间或侧面，单镜头保留双方反应；系列拆解 8 部经典电影；电影片名、测验答案、示例机位、提示词模板和口播逐字稿未公开 | [scripts/2026-12-23_dialogue-three-composition-methods-seagull.md](scripts/2026-12-23_dialogue-three-composition-methods-seagull.md) |
 | 2026-12-04 | 海报排版构成图集：阿冲设计便签图文作品 | 阿冲设计便签（课程看主页） | 排版 / 平面设计 / 海报设计 / 构成案例 / 图文图集 | 多图海报案例集；标签为排版、平面设计、海报设计；OCR 提取到 ROBERT CAPA《失焦》摄影书籍海报；正文未逐条标注各图构图法则，其余图片字体、配色、网格、层级和评论正文未提取 | [scripts/2026-12-04_poster-composition-layout-examples-achong.md](scripts/2026-12-04_poster-composition-layout-examples-achong.md) |
+| 2026-08-06 | AI 对白提示词万能公式：让 AI 演员表演有“灵魂”（foyege） | foyege | AI 短片 / AI 演员 / 对白设计 / 情绪提示词 / 小云雀 Seedance | 页面章节要点：设计话轮，加入声音重叠和音量变化；判断言语流失，按情绪选择口吃、重复、沉默或改口；悲伤公式为生理泄露 + 自我控制 + 关系目标；在小云雀分层写提示词并安排口吃位置与情绪承接；MCP 详情不可用，完整 5000 字提示词、口播、参数和评论未公开 | [scripts/2026-08-06_ai-dialogue-prompt-formula-foyege.md](scripts/2026-08-06_ai-dialogue-prompt-formula-foyege.md) |
 
 ## 设计素材库（海报 / 视觉日更）
 
